@@ -1,73 +1,146 @@
-# Welcome to your Lovable project
+# Elastic Surface
 
-## Project info
+**“Elastic World” — A Mouse-Driven Elastic Interface**
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+**Prompt:**
+Create a minimal, mouse-driven website that behaves like a **stretchable, elastic surface**.
+The interface should feel as if it is made from **soft rubber or flexible fabric**, reacting physically to the user’s cursor.
 
-## How can I edit this code?
+This is not a decorative animation — it is a **tactile system** where every movement applies force, tension, and release.
 
-There are several ways of editing your application.
+---
 
-**Use Lovable**
+### Core Rules
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+* No scrolling
+* No timelines
+* No predefined animations
+* All motion is generated **only by mouse movement, speed, and direction**
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+### Mouse Interactions
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+#### 1. Cursor Pressure
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+* The cursor presses into the surface as it moves
+* The surface **dents inward** beneath the cursor
+* The faster the cursor moves, the deeper and wider the deformation
 
-Follow these steps:
+#### 2. Elastic Drag
+
+* Text and UI elements **lag behind the cursor**
+* Elements stretch toward the cursor like elastic bands
+* When the cursor stops, elements **snap back** with damped oscillation
+
+#### 3. Wave Propagation
+
+* Quick mouse movements create **ripples** across the interface
+* Waves spread outward and gradually lose energy
+* Slow movement produces almost no visible waves
+
+#### 4. Release & Recovery
+
+* When the cursor leaves an area:
+
+  * The surface slowly returns to its neutral state
+  * No instant reset — recovery feels physical and organic
+* Slight overshoot is encouraged (rubber-like behavior)
+
+---
+
+### Click Interaction
+
+* Click applies a **strong impulse**
+* A visible elastic shockwave expands from the click point
+* Nearby elements stretch, compress, then stabilize
+
+---
+
+### Visual Style
+
+* Extremely minimal
+* Neutral background
+* No gradients or illustrations
+* Motion is the main visual language
+* Subtle shadows or depth only when deformation occurs
+
+---
+
+### Typography
+
+* Clean, geometric sans-serif
+* Text should **bend and stretch**, never break
+* Legibility is preserved even during deformation
+
+---
+
+### Motion Philosophy
+
+* All motion must follow:
+
+  * Spring physics
+  * Damping
+  * Inertia
+* No linear or mechanical easing
+* Everything should feel **soft but controlled**
+
+---
+
+### Emotional Tone
+
+* Calm
+* Satisfying
+* Intelligent
+* Feels “touchable” even without touch
+
+---
+
+### Conceptual Meaning
+
+This interface explores the idea that:
+
+> “Interaction is not instant — it leaves tension behind.”
+
+The cursor is not a pointer.
+It is a **force applied to a living surface**.
+
+---
+
+### Technical Direction (optional)
+
+* Real-time deformation driven by cursor velocity
+* Spring-based physics model
+* Continuous animation loop
+* No preset keyframes
+
+---
+
+### Final Impression
+
+The user should:
+
+* Want to move the mouse slowly and deliberately
+* Feel resistance and release
+* Trust the interface as if it were physical
+
+This project was built with [Lovable](https://lovable.dev).
+
+## Build with Lovable
+
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/3d16cf33-1d83-4b86-8444-70152c6bf424).
+
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
+git clone <this-repository-url>
+cd <repository-name>
 npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
